@@ -1,6 +1,6 @@
-# 1tonce 的小游戏厅
+# 小游戏入口
 
-个人 GitHub Pages 首页，入口指向：
+极简 GitHub Pages 导航首页：右上角保留 GitHub 按钮，下方直接展示两个游戏入口。
 
 - 大嘴鱼界车制造厂：<https://1tonce.github.io/Dazui/>
 - 大狗Tap：<https://1tonce.github.io/DagouJiao/>
